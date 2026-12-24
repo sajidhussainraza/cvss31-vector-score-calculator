@@ -1,0 +1,19 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="cvss31-vector-score-calculator"
+version="1.0.0"
+description="Compute CVSS v3.1 base scores from vector strings"
+readme="README.md"
+license={text="MIT"}
+authors=[{name="Sajid Hussain Raza", email="info@cyberlegends.org"}]
+requires-python=">=3.9"
+keywords=["cvss", "vapt", "vulnerability-management", "scoring", "penetration-testing", "python"]
+
+[project.scripts]
+cvss31-vector-score-calculator="cvss31_vector_score_calculator.cli:main"
+
+[tool.setuptools.packages.find]
+where=["src"]
